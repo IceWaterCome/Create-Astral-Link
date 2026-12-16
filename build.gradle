@@ -1,0 +1,108 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    // Create and Ad Astra (any Modrinth project by id or slug)
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+}
+
+neoForge {
+    version = neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+            // Dev-only debug bridge (put ctcdebug.jar into run/mods); its own port, so that it does not
+            // clash with the Prism instance or another mod's dev client
+            systemProperty 'ctcdebug.enabled', 'true'
+            systemProperty 'ctcdebug.port', '25601'
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+// Create ships its libraries as nested jars; unpack them for the compile classpath
+configurations { createJar { transitive = false } }
+def createLibsDir = layout.buildDirectory.dir('create-libs')
+def extractCreateLibs = tasks.register('extractCreateLibs', Copy) {
+    from({ zipTree(configurations.createJar.singleFile) }) {
+        include 'META-INF/jarjar/*.jar'
+        eachFile { path = name }
+        includeEmptyDirs = false
+    }
+    into createLibsDir
+}
+def createLibs = fileTree(createLibsDir) { include '*.jar' }
+
+dependencies {
+    // Both are required at runtime; for runClient / runServer put them and their dependencies
+    // (resourcefullib, resourcefulconfig, common_storage_lib) into run/mods/
+    compileOnly "maven.modrinth:ad-astra:${ad_astra_version}"
+    compileOnly "maven.modrinth:LNytGWDc:${create_modrinth_version}"
+    createJar "maven.modrinth:LNytGWDc:${create_modrinth_version}"
+    // Flywheel, Ponder (with Catnip) and Registrate, which Create's classes refer to
+    compileOnly files(createLibs) { builtBy extractCreateLibs }
+}
+
+// Expand gradle.properties values into neoforge.mods.toml
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var replaceProperties = [
+            minecraft_version_range: minecraft_version_range,
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Copy the built jar into a local modpack checkout for testing (fixed file name so packwiz keeps one entry).
+// Default: the workspace layout <root>/mods/<this repo> + <root>/modpack. Override with -PpackDir=<path>.
+// Run `packwiz refresh` in the modpack afterwards. Releases reach the pack through GitHub Releases instead.
+tasks.register('installToPack', Copy) {
+    group = 'modpack'
+    description = 'Copies the mod jar into <packDir>/mods/'
+    dependsOn tasks.named('jar')
+    from(tasks.named('jar').flatMap { it.archiveFile })
+    into file("${findProperty('packDir') ?: '../../modpack'}/mods")
+    rename { "${mod_id}.jar" }
+}

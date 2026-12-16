@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "PCP",
+    " B "
+  ],
+  "key": {
+    "T": {
+      "item": "create:propeller"
+    },
+    "P": {
+      "tag": "ad_astra:desh_plates"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "B": {
+      "item": "ad_astra:oxygen_gear"
+    }
+  },
+  "result": {
+    "id": "create_astral_link:oxygen_ventilator",
+    "count": 1
+  }
+}

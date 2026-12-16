@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "create_astral_link:oxygen_ventilator",
+    "create_astral_link:oxygen_charger",
+    "create_astral_link:water_separator"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_astral_link:block/oxygen_ventilator"
+    },
+    "facing=east": {
+      "model": "create_astral_link:block/oxygen_ventilator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_astral_link:block/oxygen_ventilator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_astral_link:block/oxygen_ventilator",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "create_astral_link:block/oxygen_ventilator",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "create_astral_link:block/oxygen_ventilator",
+      "x": 90
+    }
+  }
+}

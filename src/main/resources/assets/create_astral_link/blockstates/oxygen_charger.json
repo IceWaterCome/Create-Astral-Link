@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_astral_link:block/oxygen_charger"
+    },
+    "facing=east": {
+      "model": "create_astral_link:block/oxygen_charger",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_astral_link:block/oxygen_charger",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_astral_link:block/oxygen_charger",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "create_astral_link:block/oxygen_charger",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "create_astral_link:block/oxygen_charger",
+      "x": 90
+    }
+  }
+}

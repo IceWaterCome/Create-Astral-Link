@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "PCP",
+    " B "
+  ],
+  "key": {
+    "T": {
+      "item": "create:whisk"
+    },
+    "P": {
+      "tag": "ad_astra:steel_plates"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "B": {
+      "item": "create:mechanical_pump"
+    }
+  },
+  "result": {
+    "id": "create_astral_link:water_separator",
+    "count": 1
+  }
+}

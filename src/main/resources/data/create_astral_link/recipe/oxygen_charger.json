@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "PCP",
+    " B "
+  ],
+  "key": {
+    "T": {
+      "item": "ad_astra:gas_tank"
+    },
+    "P": {
+      "tag": "ad_astra:steel_plates"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "B": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "result": {
+    "id": "create_astral_link:oxygen_charger",
+    "count": 1
+  }
+}
