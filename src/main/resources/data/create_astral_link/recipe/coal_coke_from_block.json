@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/coal_coke"
+    }
+  ],
+  "result": {
+    "id": "create_astral_link:coal_coke",
+    "count": 9
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "values": {
+    "create_astral_link:coal_coke": {
+      "burn_time": 3200
+    },
+    "create_astral_link:coal_coke_block": {
+      "burn_time": 32000
+    }
+  }
+}

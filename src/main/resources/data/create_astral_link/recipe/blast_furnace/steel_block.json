@@ -1,0 +1,16 @@
+{
+  "type": "create_astral_link:blast_furnace",
+  "ingredients": [
+    {
+      "tag": "c:storage_blocks/iron"
+    },
+    {
+      "tag": "c:storage_blocks/coal_coke"
+    }
+  ],
+  "result": {
+    "id": "ad_astra:steel_block",
+    "count": 1
+  },
+  "time": 2400
+}

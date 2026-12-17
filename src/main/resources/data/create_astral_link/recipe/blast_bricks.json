@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "DBD",
+    "BMB",
+    "DBD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "B": {
+      "item": "minecraft:brick"
+    },
+    "M": {
+      "item": "create_astral_link:refractory_mortar"
+    }
+  },
+  "result": {
+    "id": "create_astral_link:blast_bricks",
+    "count": 4
+  }
+}

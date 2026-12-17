@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " P ",
+    "BAB",
+    " S "
+  ],
+  "key": {
+    "P": {
+      "item": "create:propeller"
+    },
+    "B": {
+      "item": "create_astral_link:blast_bricks"
+    },
+    "A": {
+      "item": "create:andesite_casing"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_astral_link:blast_furnace_blower",
+    "count": 1
+  }
+}

@@ -16,6 +16,10 @@ import org.slf4j.Logger;
  * way a steam engine attaches to a boiler (see the {@code oxygen} package). The ventilator fills a
  * sealed room with oxygen, the charger fills space suits and gas tanks, and the separator makes
  * oxygen from water.
+ *
+ * <p>Steel: two brick multiblocks without screens (see the {@code furnace} package). The coke oven
+ * turns coal into coal coke and creosote oil, the blast furnace turns iron and coal coke into Ad
+ * Astra's steel.
  */
 @Mod(CreateAstralLink.MOD_ID)
 public final class CreateAstralLink {

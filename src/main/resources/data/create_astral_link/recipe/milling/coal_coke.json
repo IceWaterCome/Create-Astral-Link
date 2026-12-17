@@ -1,0 +1,14 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "tag": "c:coal_coke"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "id": "create_astral_link:coal_coke_dust"
+    }
+  ]
+}

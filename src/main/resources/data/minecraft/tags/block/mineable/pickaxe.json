@@ -3,6 +3,12 @@
   "values": [
     "create_astral_link:oxygen_ventilator",
     "create_astral_link:oxygen_charger",
-    "create_astral_link:water_separator"
+    "create_astral_link:water_separator",
+    "create_astral_link:coke_oven_bricks",
+    "create_astral_link:coke_oven",
+    "create_astral_link:blast_bricks",
+    "create_astral_link:blast_furnace",
+    "create_astral_link:blast_furnace_blower",
+    "create_astral_link:coal_coke_block"
   ]
 }

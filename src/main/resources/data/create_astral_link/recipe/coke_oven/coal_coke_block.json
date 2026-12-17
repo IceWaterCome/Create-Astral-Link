@@ -1,0 +1,17 @@
+{
+  "type": "create_astral_link:coke_oven",
+  "ingredients": [
+    {
+      "item": "minecraft:coal_block"
+    }
+  ],
+  "result": {
+    "id": "create_astral_link:coal_coke_block",
+    "count": 1
+  },
+  "time": 3200,
+  "fluid": {
+    "id": "create_astral_link:creosote",
+    "amount": 2250
+  }
+}

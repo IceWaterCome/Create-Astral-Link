@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": {
+      "tag": "c:coal_coke"
+    }
+  },
+  "result": {
+    "id": "create_astral_link:coal_coke_block",
+    "count": 1
+  }
+}

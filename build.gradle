@@ -67,6 +67,8 @@ dependencies {
     compileOnly "maven.modrinth:ad-astra:${ad_astra_version}"
     compileOnly "maven.modrinth:LNytGWDc:${create_modrinth_version}"
     createJar "maven.modrinth:LNytGWDc:${create_modrinth_version}"
+    // Optional: recipe pages for the coke oven and the blast furnace
+    compileOnly "maven.modrinth:jei:${jei_version}"
     // Flywheel, Ponder (with Catnip) and Registrate, which Create's classes refer to
     compileOnly files(createLibs) { builtBy extractCreateLibs }
 }

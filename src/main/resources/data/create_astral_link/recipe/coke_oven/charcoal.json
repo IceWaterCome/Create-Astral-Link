@@ -1,0 +1,17 @@
+{
+  "type": "create_astral_link:coke_oven",
+  "ingredients": [
+    {
+      "tag": "minecraft:logs_that_burn"
+    }
+  ],
+  "result": {
+    "id": "minecraft:charcoal",
+    "count": 1
+  },
+  "time": 200,
+  "fluid": {
+    "id": "create_astral_link:creosote",
+    "amount": 125
+  }
+}

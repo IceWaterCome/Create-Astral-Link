@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CBC",
+    "BSB",
+    "CBC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:clay_ball"
+    },
+    "B": {
+      "item": "minecraft:brick"
+    },
+    "S": {
+      "tag": "c:sandstone/blocks"
+    }
+  },
+  "result": {
+    "id": "create_astral_link:coke_oven_bricks",
+    "count": 4
+  }
+}

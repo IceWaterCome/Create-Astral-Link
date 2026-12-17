@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_astral_link:block/blast_furnace_blower"
+    },
+    "facing=east": {
+      "model": "create_astral_link:block/blast_furnace_blower",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_astral_link:block/blast_furnace_blower",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_astral_link:block/blast_furnace_blower",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "create_astral_link:block/blast_furnace_blower",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "create_astral_link:block/blast_furnace_blower",
+      "x": 90
+    }
+  }
+}

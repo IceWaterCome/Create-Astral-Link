@@ -27,7 +27,8 @@ import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.IFluidHandler.FluidAction;
 
 /**
- * Ponder scenes of the three oxygen machines. The schematics
+ * The mod's Ponder plugin, with the scenes of the three oxygen machines (those of the brick
+ * structures are in {@link FurnacePonder}). The schematics
  * ({@code assets/create_astral_link/ponder/<block>.nbt}) come from {@code tools/gen_assets.py} and
  * share one layout: a fluid tank at (3, 1, 2), the machine on its west face at (2, 1, 2), and a
  * shaft and a motor to the north of the machine. The English texts here are the en_us lang
@@ -50,6 +51,7 @@ public final class OxygenPonder implements PonderPlugin {
                 .addStoryBoard("oxygen_charger", OxygenPonder::charger);
         helper.forComponents(ModContent.SEPARATOR.getId())
                 .addStoryBoard("water_separator", OxygenPonder::separator);
+        FurnacePonder.registerScenes(helper);
     }
 
     @Override

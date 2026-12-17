@@ -1,0 +1,16 @@
+{
+  "type": "create_astral_link:blast_furnace",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_iron"
+    },
+    {
+      "tag": "c:coal_coke"
+    }
+  ],
+  "result": {
+    "id": "ad_astra:steel_ingot",
+    "count": 1
+  },
+  "time": 300
+}
